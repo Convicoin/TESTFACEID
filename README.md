@@ -1,5 +1,31 @@
 # deepface
 
+## Quick Start for This Repository
+
+If you just need to set up the Python environment for this project on macOS, follow these steps:
+
+1. Open the **Terminal** application.
+2. Change to the folder that contains this repository. For example:
+   ```bash
+   cd /path/to/TESTFACEID
+   ```
+3. Run the setup script:
+   ```bash
+   ./run_setup.sh
+   ```
+   The script creates a virtual environment in `./venv`, activates it, upgrades `pip`, and installs all required packages.
+4. Once the script finishes, you can start working in that Terminal session immediately—the virtual environment is already active.
+5. Whenever you open a new Terminal window later, activate the environment again by running:
+   ```bash
+   source venv/bin/activate
+   ```
+6. When you are done working, leave the virtual environment with:
+   ```bash
+   deactivate
+   ```
+
+For more details about the project itself, continue reading below.
+
 <div align="center">
 
 [![Downloads](https://static.pepy.tech/personalized-badge/deepface?period=total&units=international_system&left_color=grey&right_color=blue&left_text=downloads)](https://pepy.tech/project/deepface)
